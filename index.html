@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Crypto Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="space-background">
+        <div class="stars"></div>
+        <div class="twinkling"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>Jokpram Crypto Monitor</h1>
+            <p>Pantau pergerakan harga cryptocurrency secara real-time</p>
+        </header>
+        
+        <div class="controls">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Cari cryptocurrency...">
+            </div>
+            <div class="sort-container">
+                <select id="sortSelect">
+                    <option value="rank">Urutkan berdasarkan: Rank</option>
+                    <option value="name">Urutkan berdasarkan: Nama</option>
+                    <option value="price">Urutkan berdasarkan: Harga</option>
+                    <option value="change">Urutkan berdasarkan: Perubahan 24 jam</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Mengambil data cryptocurrency...</p>
+        </div>
+        
+        <div class="crypto-grid" id="cryptoGrid"></div>
+        
+        <div class="refresh-container">
+            <button id="refreshBtn" class="refresh-btn">Refresh Data</button>
+            <span class="last-updated" id="lastUpdated"></span>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
